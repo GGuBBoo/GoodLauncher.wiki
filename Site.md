@@ -4,7 +4,7 @@
 
 ## 안드로이드 스튜디오 테마
 
-https://bottlecok.tistory.com/84
+* https://bottlecok.tistory.com/84
 
 ## 스타일 및 테마 디벨로퍼
 
