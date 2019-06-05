@@ -3,24 +3,5 @@
 * Image Asset Studio : https://developer.android.com/studio/write/image-asset-studio.html?hl=ko
 * Launcher Icon Editer : https://romannurik.github.io/AndroidAssetStudio/index.html
 
-## preference참고
-
-* https://itmir.tistory.com/523**
-* https://stackoverflow.com/questions/22444773/how-to-enable-disable-a-preference**
-* https://blog.naver.com/liar1938/30173930915**
-
-## 서비스 생성 예제 참고
-
-* https://milkissboy.tistory.com/46
-* https://itmir.tistory.com/548
-* https://itmir.tistory.com/414
-* https://limkydev.tistory.com/44
-
-## FPS참고
-
-* https://github.com/1860yk/FpsService
-* https://github.com/wasabeef/Takt
-
-## CPU 사용량 출력
-
-* https://stackoverflow.com/questions/46714396/how-to-find-cpu-load-of-any-android-device-programmatically
+Image Asset Studio 는 안드로이드 developer 사이트에서 앱에 구동되는 아이콘들에 대한 설명이 적혀있습니다.
+Launcher Icon Editer 는 앱의 아이콘을 만들거나 직접 사진을 구해서 수정할 수 있는 사이트입니다.
