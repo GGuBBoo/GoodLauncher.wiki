@@ -8,3 +8,4 @@ OpenLauncher를 수정하며 GoodLauncher를 제작하는데 참고한 사이트
 
 ## 주요 Wiki's
 * [전체 사이트](https://github.com/GGuBBoo/GoodLauncher/wiki/Site)
+* [회고록](https://github.com/GGuBBoo/GoodLauncher/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D-%EC%A0%84%EC%B2%B4)
