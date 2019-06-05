@@ -14,5 +14,4 @@
 
 * http://dktfrmaster.blogspot.com/2016/09/constraintlayout.html
 
-**xml이 invisible visible을 사용하지않고 **
-**더 유동적으로 보이고 없애고 할수있음**
+xml이 invisible visible을 사용하지않고 더 유동적으로 보이고 없애고 할수있음
